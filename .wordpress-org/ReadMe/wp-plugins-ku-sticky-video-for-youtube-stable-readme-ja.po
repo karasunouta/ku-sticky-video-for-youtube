@@ -1,39 +1,199 @@
-# Translation of Plugins - KU Sticky Video for YouTube - Stable Readme (latest release) in Japanese
-# This file is distributed under the same license as the Plugins - KU Sticky Video for YouTube - Stable Readme (latest release) package.
+# Translation of Plugins - Karasunouta Sticky Video for YouTube - Stable Readme (latest release) in Japanese
+# This file is distributed under the same license as the Plugins - Karasunouta Sticky Video for YouTube - Stable Readme (latest release) package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-06-17 14:15:31+0000\n"
+"PO-Revision-Date: 2026-11-29 08:14:17+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: GlotPress/4.0.3\n"
+"X-Generator: GlotPress/4.1.0\n"
 "Language: ja_JP\n"
-"Project-Id-Version: Plugins - KU Sticky Video for YouTube - Stable Readme (latest release)\n"
+"Project-Id-Version: Plugins - Karasunouta Sticky Video for YouTube - Stable Readme (latest release)\n"
+
+#. Plugin name.
+#, gp-priority: high
+msgid "Karasunouta Sticky Video for YouTube"
+msgstr "Karasunouta Sticky Video for YouTube"
 
 #. Short description.
 #, gp-priority: high
 msgid "Automatically float YouTube videos on scroll as a sticky video. Features picture in picture floating video and smooth youtube scroll follow."
 msgstr "YouTube 動画をスクロール時に自動で追従表示 (ピクチャーインピクチャー風) します。スムーズなスクロール追従機能を搭載しています。"
 
-#. Plugin name.
-#, gp-priority: high
-msgid "KU Sticky Video for YouTube"
-msgstr "KU Sticky Video for YouTube"
+#. Found in description list item.
+msgid "<a href=\"https://wordpress.org/plugins/youtube-embed-plus/\">EmbedPlus for YouTube</a>: Requires JS hook configuration in functions.php (see the \"EmbedPlus for YouTube Compatibility\" section below for details)"
+msgstr "<a href=\"https://wordpress.org/plugins/youtube-embed-plus/\">EmbedPlus for YouTube</a>: functions.php などで JS フックの設定が必要 (詳細は下記の「EmbedPlus for YouTube 互換性」セクションを参照)"
+
+#. Found in installation paragraph.
+msgid "To rebuild the minified assets, run the following commands in the plugin directory:"
+msgstr "圧縮されたアセットを再ビルドするには、プラグインディレクトリで次のコマンドを実行します:"
+
+#. Found in installation paragraph.
+msgid "<strong>Build Instructions (for developers)</strong>"
+msgstr "<strong>ビルド手順 (開発者向け)</strong>"
+
+#. Found in installation list item.
+msgid "<code>npm run build</code> (to compile the source files using <code>@wordpress/scripts</code>)"
+msgstr "<code>npm run build</code> (<code>@wordpress/scripts</code> を使用してソースファイルをコンパイル)"
+
+#. Found in installation list item.
+msgid "<code>npm install</code> (to install build dependencies)"
+msgstr "<code>npm install</code> (ビルド用の依存関係をインストール)"
+
+#. Found in faq paragraph.
+msgid "Due to how lazy-loading plugins defer iframe loading, initial detection of the first video may not be stable. To ensure stable operation, please add the page's first YouTube video embed to the exclusion list in your lazy-loading plugin's settings."
+msgstr "LazyLoad 系プラグインの読み込みタイミングにより、最初の動画の自動検出が不安定になる場合があります。安定して動作させるには、ご利用の LazyLoad 系プラグインの設定で、ページの最初の YouTube 埋め込み動画を遅延読み込み (LazyLoad) の対象外に設定してください。"
+
+#. Found in faq header.
+msgid "Why does a subsequent video become sticky instead of the first video when using a lazy-loading plugin?"
+msgstr "LazyLoad 系プラグインを使用している際、ページの最初の動画ではなく2番目以降の動画が追従プレイヤーになってしまうのはなぜですか ?"
 
 #. Found in description paragraph.
+msgid "The following plugins have been tested and confirmed to work seamlessly alongside this plugin:"
+msgstr "以下のプラグインは、本プラグインと併用して正常に動作することを確認しています:"
+
+#. Found in description list item.
+msgid "<a href=\"https://wordpress.org/plugins/lazy-load-for-videos/\">Lazy Load for Videos</a>"
+msgstr "<a href=\"https://wordpress.org/plugins/lazy-load-for-videos/\">Lazy Load for Videos</a>"
+
+#. Found in description list item.
+msgid "<a href=\"https://wordpress.org/plugins/embed-optimizer/\">Embed Optimizer</a>"
+msgstr "<a href=\"https://wordpress.org/plugins/embed-optimizer/\">Embed Optimizer</a>"
+
+#. Found in description header.
+msgid "Tested Compatible Plugins"
+msgstr "併用動作確認済みプラグイン"
+
+#. Found in description paragraph.
+msgid "To enable the sticky video effect for videos embedded via EmbedPlus, add the following PHP code snippet to your theme's <code>functions.php</code> file (preferably in a child theme):"
+msgstr "EmbedPlus 経由で埋め込まれた動画で追従効果を有効にするには、以下の PHP コードスニペットをお使いのテーマ (子テーマを推奨) の <code>functions.php</code> ファイルに追加してください:"
+
+#. Found in description paragraph.
+msgid "The \"EmbedPlus for YouTube\" plugin uses a unique architecture with custom initialization wrappers and dynamic lazy-loading. Because of these modifications, standard player tracking scripts cannot automatically capture its state change events."
+msgstr "EmbedPlus for YouTube プラグインは、カスタム初期化ラッパーや動的な遅延読み込みといった独自のアーキテクチャを採用しています。これらのカスタマイズの影響により、標準のプレイヤー追従スクリプトでは再生状態の変更イベントを自動的にキャッチできません。"
+
+#. Found in faq paragraph.
+msgid "Due to the highly customized nature of the \"EmbedPlus for YouTube\" plugin (such as dynamic lazy-loading and custom player wrappers), it cannot be tracked automatically out of the box. However, you can achieve full compatibility by adding a small code snippet to your theme. Please refer to the \"EmbedPlus for YouTube Compatibility\" section for instructions."
+msgstr "EmbedPlus for YouTube プラグインは独自のカスタマイズ (動的な遅延読み込みやカスタムプレイヤーラッパーなど) が行われているため、標準の状態では自動的に追跡できません。しかし、お使いのテーマに短いコードスニペットを追加することで、完全な互換性を確保できます。具体的な手順については、「EmbedPlus for YouTube 互換性」セクションを参照してください。"
+
+#. Found in description header.
+msgid "EmbedPlus for YouTube Compatibility"
+msgstr "EmbedPlus for YouTube 互換性"
+
+#. Found in faq header.
+msgid "Does it work with the \"EmbedPlus for YouTube\" plugin?"
+msgstr "EmbedPlus for YouTube プラグインで埋め込んだ動画に対応していますか ?"
+
+#. Found in description paragraph.
+msgid "When a user scrolls past a playing video, the player smoothly glides to the corner of the page so they can keep watching. This prevents interruptions, keeping users engaged with your content while they read."
+msgstr "ユーザーが再生中の動画を通り過ぎてスクロールすると、プレイヤーがスムーズにページの隅へとスライドし、そのまま視聴を続けられます。これにより視聴が途切れるのを防ぎ、ユーザーが記事を読み進めている間もコンテンツへのエンゲージメントを維持できます。"
+
+#. Screenshot description.
+msgid "The upper part of the plugin settings page (General Settings)."
+msgstr "プラグイン設定ページの上部 (全般設定)。"
+
+#. Found in description list item.
+msgid "💻 <strong>Open Source</strong>: This plugin contains minified JavaScript for performance. The complete, unminified source code is available on <a href=\"https://github.com/karasunouta/ku-sticky-video-for-youtube\">GitHub</a>."
+msgstr "💻 <strong>オープンソース</strong>: このプラグインにはパフォーマンス向上のために圧縮された JavaScript が含まれています。圧縮されていない完全なソースコードは <a href=\"https://github.com/karasunouta/ku-sticky-video-for-youtube\">GitHub</a> で公開されています。"
+
+#. Found in description list item.
+msgid "📖 <strong>Interactive Demo &amp; Guide</strong>: To experience the sticky video effect live on a blog post, read the backstory behind the plugin, and see setup screenshots, check out the <a href=\"https://karasunouta.com/en/wp-plugins/ku-sticky-video-for-youtube/\">KU Sticky Video for YouTube Introduction &amp; Live Demo</a>."
+msgstr "📖 <strong>インタラクティブデモ &amp; ガイド</strong>: ブログ記事上で実際に動画の追従効果を体験し、プラグイン開発の背景にあるストーリーを読み、設定手順のスクリーンショットを確認するには、<a href=\"https://karasunouta.com/wp-plugins/ku-sticky-video-for-youtube/\">KU Sticky Video for YouTube の紹介 &amp; ライブデモ</a> をご覧ください。"
+
+#. Found in description header.
+msgid "Resources"
+msgstr "リソース"
+
+#. Found in faq paragraph.
+msgid ""
+"Yes! <strong>KU Sticky Video for YouTube Pro</strong> extends the free plugin with advanced targeting, full design customization, exclusion zones, per-page filter hooks, and more.\n"
+"👉 <a href=\"https://karasunouta.com/en/store/ku-sticky-video-for-youtube-pro/\">View Pro details and pricing</a> | <a href=\"https://karasunouta.com/en/ku-sticky-video-for-youtube-pro-demo/\">Try the live demo</a>"
+msgstr ""
+"はい ! <strong>KU Sticky Video for YouTube Pro</strong> は、高度なターゲティング、デザインの完全カスタマイズ、除外ゾーン、ページ単位のフィルターフックなど、多彩な機能で通常版を拡張します。\n"
+"👉 <a href=\"https://karasunouta.com/store/ku-sticky-video-for-youtube-pro/\">Pro 版の詳細と価格を見る</a> | <a href=\"https://karasunouta.com/ku-sticky-video-for-youtube-pro-demo/\">ライブデモを試す</a>"
+
+#. Found in description paragraph.
+msgid ""
+"Need more control? <strong>KU Sticky Video for YouTube Pro</strong> adds a suite of advanced options for power users and professional sites.\n"
+"👉 <a href=\"https://karasunouta.com/en/store/ku-sticky-video-for-youtube-pro/\">View Pro details and pricing</a> | <a href=\"https://karasunouta.com/en/ku-sticky-video-for-youtube-pro-demo/\">Try the live demo</a>"
+msgstr ""
+"さらに高度な設定をお求めですか ? <strong>KU Sticky Video for YouTube Pro</strong> は、パワーユーザーやプロフェッショナルサイト向けに多彩な高度オプションを追加します。\n"
+"👉 <a href=\"https://karasunouta.com/store/ku-sticky-video-for-youtube-pro/\">Pro 版の詳細と価格を見る</a> | <a href=\"https://karasunouta.com/ku-sticky-video-for-youtube-pro-demo/\">ライブデモを試す</a>"
+
+#. Found in description list item.
+msgid "<strong>Updates</strong>: [Free] Auto-updates through WordPress.org. / [Pro] Auto-updates via the WordPress dashboard after license activation in settings."
+msgstr "<strong>アップデート</strong>: [通常版] WordPress.org 経由で自動更新。/ [Pro] 設定でライセンスを有効化後、WordPress ダッシュボードから自動更新。"
+
+#. Found in description list item.
+msgid "<strong>Filter Hooks</strong>: [Free] Not available. / [Pro] Override settings conditionally per page via a filter hook in functions.php."
+msgstr "<strong>フィルターフック</strong>: [通常版] 非対応。/ [Pro] functions.php のフィルターフックを使ってページごとに設定を上書き可能。"
+
+#. Found in description list item.
+msgid "<strong>Live Preview</strong>: [Free] Not available. / [Pro] Real-time preview in the settings panel with one-click reset to defaults."
+msgstr "<strong>ライブプレビュー</strong>: [通常版] 非対応。/ [Pro] 設定パネル内でリアルタイムプレビューを表示。ワンクリックでデフォルトにリセット可能。"
+
+#. Found in description list item.
+msgid "<strong>Close Button</strong>: [Free] Standard design, fixed at top-right. / [Pro] Customizable colors and placement (all 4 corners). Option to show only when the video is paused."
+msgstr "<strong>閉じるボタン</strong>: [通常版] 標準デザイン、右上固定。/ [Pro] 色と配置 (4 隅から選択) をカスタマイズ可能。動画の一時停止中のみ表示するオプションあり。"
+
+#. Found in description list item.
+msgid "<strong>Player Styling</strong>: [Free] Fixed design (8px border-radius, default shadow, no border). / [Pro] Fully customizable border-radius, shadow opacity, border width, and border color."
+msgstr "<strong>プレイヤーのスタイル</strong>: [通常版] デザイン固定 (border-radius: 8px、デフォルトのシャドウ、ボーダーなし)。/ [Pro] border-radius・シャドウの透明度・ボーダーの太さ・色を自由にカスタマイズ可能。"
+
+#. Found in description list item.
+msgid "<strong>Keep Sticky on End</strong>: [Free] Not available. / [Pro] Optionally keep the player sticky after playback ends — great for tutorials and course content."
+msgstr "<strong>再生終了後も追従を維持</strong>: [通常版] 非対応。/ [Pro] 再生終了後も追従表示を維持するオプション — チュートリアルやコース動画に最適。"
+
+#. Found in description list item.
+msgid "<strong>Mobile Handling</strong>: [Free] Auto-disables when the viewport is too narrow for the player. / [Pro] Also supports a custom viewport-width breakpoint to disable sticky on specific device sizes."
+msgstr "<strong>モバイル対応</strong>: [通常版] プレイヤーを表示できないほどビューポートが狭い場合は自動無効化。/ [Pro] 特定のデバイスサイズで追従を無効にするカスタムブレークポイントの設定にも対応。"
+
+#. Found in description list item.
+msgid "<strong>Exclusion Zones</strong>: [Free] Not available. / [Pro] Suppress sticky within a defined pixel range from the top or bottom of the viewport — useful for avoiding overlap with fixed headers, ads, or cookie banners."
+msgstr "<strong>除外ゾーン</strong>: [通常版] 非対応。/ [Pro] ビューポートの上端または下端から指定のピクセル範囲内で追従表示を抑制 — 固定ヘッダーや広告、クッキーバナーなどとの重なり防止に有効。"
+
+#. Found in description list item.
+msgid "<strong>Maximum Player Height</strong>: [Free] Fixed at 50% of viewport height. / [Pro] Adjustable from 10% to 100% of viewport height."
+msgstr "<strong>プレイヤーの最大高さ</strong>: [通常版] 表示領域の高さの 50% 固定。/ [Pro] 表示領域の高さの 10% 〜 100% の範囲で調整可能。"
+
+#. Found in description list item.
+msgid "<strong>Screen Margins</strong>: [Free] Fixed at 20px from screen edges. / [Pro] Independently adjustable in pixels for horizontal and vertical offsets."
+msgstr "<strong>画面の余白</strong>: [通常版] 画面端から 20px 固定。/ [Pro] 水平・垂直方向のオフセットをそれぞれピクセル単位で個別に調整可能。"
+
+#. Found in description list item.
+msgid "<strong>Sticky Positioning</strong>: [Free] Bottom-right and bottom-left. / [Pro] All four corners (top-right and top-left added)."
+msgstr "<strong>追従表示の位置</strong>: [通常版] 右下・左下のみ。/ [Pro] 4 隅すべて (右上・左上が追加)。"
+
+#. Found in description list item.
+msgid "<strong>Multiple Video Support</strong>: [Free] Only the first matched video becomes sticky. / [Pro] Sticky target auto-switches to whichever video is currently playing."
+msgstr "<strong>複数動画への対応</strong>: [通常版] 対象となる最初の動画のみ追従表示されます。/ [Pro] 再生中の動画に追従対象が自動的に切り替わります。"
+
+#. Found in description list item.
+msgid "<strong>Target Video Selection</strong>: [Free] Exclusion mode only — add a CSS class to opt videos out. / [Pro] Inclusion mode also available — add a CSS class to opt specific videos in."
+msgstr "<strong>ターゲット動画の選択方法</strong>: [通常版] 除外モードのみ — CSS クラスを追加して特定の動画を対象外にします。/ [Pro] 包含モードも利用可能 — CSS クラスを追加して特定の動画だけを追従対象にできます。"
+
+#. Found in faq header.
+msgid "Is there a Pro version with more features?"
+msgstr "より多くの機能を備えた Pro 版はありますか ?"
+
+#. Found in description header.
+msgid "Free vs Pro Feature Comparison"
+msgstr "通常版 vs Pro 版 機能比較"
+
+#. Found in faq paragraph.
 msgid "Yes, it works out of the box with the default WordPress YouTube Embed blocks, as well as classic editor embeds and raw iframe codes within post content."
 msgstr "はい、インストールするだけで WordPress 標準の YouTube 埋め込みブロックで動作します。また、クラシックエディターでの埋め込みや、投稿コンテンツ内の生の iframe コードにも対応しています。"
 
-#. Found in description paragraph.
+#. Found in faq paragraph.
 msgid "Yes. There is a setting to automatically disable the sticky player on narrow viewports (mobile devices). This ensures a clean and user-friendly experience on smaller screens where screen space is limited."
 msgstr "はい。幅の狭いビューポート (モバイル端末) で自動的に追従プレイヤーを無効化する設定があります。これにより、表示スペースが限られた小さな画面でも、すっきりと使いやすいユーザー体験を維持できます。"
 
-#. Found in description paragraph.
+#. Found in faq paragraph.
 msgid "You can adjust the Z-index setting in the plugin options (Settings -&gt; KU Sticky Video for YouTube). Increasing the Z-index will bring the player forward, while decreasing it can place it behind sticky menus. You can also switch the display position between Bottom Right and Bottom Left."
 msgstr "プラグインのオプション設定 (設定 -&gt; KU Sticky Video for YouTube) で Z-index の設定を調整できます。Z-index の値を大きくするとプレイヤーが手前に表示され、小さくすると固定メニューの背後に配置できます。また、表示位置を「右下」と「左下」の間で切り替えることも可能です。"
 
-#. Found in description paragraph.
+#. Found in faq paragraph.
 msgid "No, it is built with performance in mind. The plugin is extremely lightweight (minified vanilla JS, no jQuery) and utilizes conditional loading. This means scripts and styles are only loaded on pages or posts that actually contain YouTube video embeds. Other pages will remain completely untouched."
 msgstr "いいえ、パフォーマンスに配慮して設計されています。プラグインは非常に軽量 (圧縮されたバニラ JS を使用、jQuery 不使用) で、条件付き読み込みを採用しています。これにより、スクリプトやスタイルは実際に YouTube 動画の埋め込みが含まれるページや投稿でのみ読み込まれます。その他のページには一切影響を与えません。"
 
@@ -42,84 +202,24 @@ msgid "Whether you want to implement <strong>youtube scroll</strong> tracking or
 msgstr "<strong>YouTube スクロール</strong>追従機能を実装したい場合でも、シンプルな<strong>フローティング動画</strong>ウィジェットを導入したい場合でも、このプラグインは特別な設定なしで高いパフォーマンスを発揮します。"
 
 #. Found in description paragraph.
-msgid "When a user scrolls past a playing video, the player smoothly glides to the corner of the page so they can keep watching. This prevents interruptions, keeping users engaged with your content while they read."
-msgstr "ユーザーが再生中の動画を通り過ぎてスクロールすると、プレイヤーがスムーズにページの隅へとスライドし、そのまま視聴を続けられます。これにより視聴が途切れるのを防ぎ、ユーザーが記事を読み進めている間もコンテンツへのエンゲージメントを維持できます。"
-
-#. Found in description paragraph.
 msgid "Create a seamless and engaging viewing experience with <strong>KU Sticky Video for YouTube</strong>. This lightweight plugin automatically turns your YouTube embeds into a <strong>floating video</strong> (a <strong>sticky video</strong> in <strong>picture in picture</strong> style) that follows the reader as they browse your content."
 msgstr "<strong>KU Sticky Video for YouTube</strong> を使用して、シームレスで魅力的な視聴体験を提供しましょう。この軽量プラグインは、埋め込まれた YouTube 動画を自動的に<strong>フローティング動画</strong> (<strong>ピクチャーインピクチャー</strong>スタイルの<strong>追従動画</strong>) に変換し、読者がコンテンツを読み進めるのに合わせて追従表示します。"
 
-#. Found in description list item.
-msgid "Fix: Resolved an issue where sticky borders and box-sizing styles would leak and remain on the original video player after dismissing the sticky state."
-msgstr "修正: 追従状態を解除した後に、追従時のボーダーや box-sizing のスタイルが元の動画プレイヤーに残ってしまう問題を解決しました。"
-
-#. Found in description list item.
-msgid "Add: Settings link on plugins list page."
-msgstr "追加: プラグイン一覧ページに設定リンクを追加しました。"
-
-#. Found in description header.
-msgid "1.8.2"
-msgstr "1.8.2"
-
-#. Found in description header.
-msgid "1.8.3"
-msgstr "1.8.3"
-
-#. Found in description header.
+#. Found in faq header.
 msgid "Does it work with the default WordPress Gutenberg editor?"
 msgstr "WordPress 標準の Gutenberg (ブロック) エディターに対応していますか ?"
 
-#. Found in description header.
+#. Found in faq header.
 msgid "Can I disable the sticky effect on mobile devices?"
 msgstr "モバイル端末で追従効果を無効にすることはできますか ?"
 
-#. Found in description header.
+#. Found in faq header.
 msgid "How do I fix the floating player overlapping with my header menu or chat widget?"
 msgstr "追従プレイヤーがヘッダーメニューやチャットウィジェットと重なってしまう場合はどうすればよいですか ?"
 
-#. Found in description header.
+#. Found in faq header.
 msgid "Will this plugin slow down my website?"
 msgstr "このプラグインによってウェブサイトの表示速度が低下することはありますか ?"
-
-#. Found in description list item.
-msgid "Improve: Implemented conditional asset loading on PHP side to skip loading JS/CSS on singular pages that do not contain any YouTube video embeds."
-msgstr "改善：PHP 側でアセットの条件付き読み込みを実装し、YouTube 動画の埋め込みが含まれない個別ページにおいて JS および CSS の読み込みをスキップするようにしました。"
-
-#. Found in description list item.
-msgid "Improve: Migrated scroll tracking to IntersectionObserver API to eliminate layout reflows (getBoundingClientRect) for a much smoother scroll experience."
-msgstr "改善：スクロールの追従判定を IntersectionObserver API に移行し、レイアウトのリフロー (getBoundingClientRect の呼び出し) を排除することで、よりスムーズなスクロールを実現しました。"
-
-#. Found in description header.
-msgid "1.8.0"
-msgstr "1.8.0"
-
-#. Found in description list item.
-msgid "Fix: Refined YouTube API iframe loading and initialization timing."
-msgstr "修正: YouTube API の iframe 読み込みおよび初期化タイミングを調整しました。"
-
-#. Found in description list item.
-msgid "Fix: Resolved issue where the sticky player was not dismissed when playing another video while a sticky video is paused."
-msgstr "修正: 追従動画の一時停止中に別の動画を再生した際、追従プレイヤーが閉じられない問題を解決しました。"
-
-#. Found in description list item.
-msgid "Improve: Auto-limit the floating player's height to 50% of the viewport."
-msgstr "改善: 追従プレイヤーの高さを表示領域の50%までに自動制限しました。"
-
-#. Found in description list item.
-msgid "Add: Option to hide the floating player when scrolling above the original video's position."
-msgstr "追加: 元の動画の位置より上にスクロールした際、追従プレイヤーを非表示にするオプションを追加しました。"
-
-#. Found in description list item.
-msgid "Add: Configurable Z-index option to resolve overlapping with sticky header menus and chat widgets."
-msgstr "追加: 固定ヘッダーメニューやチャットウィジェットとの重なりを解消するため、Z-index を設定できるオプションを追加しました。"
-
-#. Found in description list item.
-msgid "Add: Max-width constraints for percentage-based sizes to prevent exceeding original video width or a custom pixel limit."
-msgstr "追加: パーセンテージ基準のサイズ指定において、元の動画の幅やカスタムピクセル制限を超えないようにするための最大幅制限を追加しました。"
-
-#. Found in description list item.
-msgid "Add: Support for percentage (%) and pixel (px) width units for the floating player."
-msgstr "追加: 追従プレイヤーの幅の単位として、パーセンテージ (%) およびピクセル (px) に対応しました。"
 
 #. Found in description list item.
 msgid "Beautiful and clean admin settings page."
@@ -149,8 +249,6 @@ msgstr "パーセンテージ基準のサイズ指定における最大幅の制
 msgid "Customize video width using either pixel (px) or percentage (%) units."
 msgstr "ピクセル (px) またはパーセンテージ (%) の単位を使用して、動画の幅をカスタマイズ。"
 
-
-
 #. Found in description list item.
 msgid "Choose display position: Bottom Right or Bottom Left."
 msgstr "表示位置の選択: 右下または左下。"
@@ -159,38 +257,9 @@ msgstr "表示位置の選択: 右下または左下。"
 msgid "Float YouTube video player automatically when it scrolls out of view."
 msgstr "画面外にスクロールされた際に YouTube 動画プレイヤーを自動的に追従表示。"
 
-#. Found in description header.
-msgid "1.7.0"
-msgstr "1.7.0"
-
 #. Screenshot description.
 msgid "The lower part of the plugin settings page (Layout, Width, Z-index, and Mobile settings)."
 msgstr "プラグイン設定ページの下部 (レイアウト、幅、Z-index、モバイル設定)。"
-
-#. Screenshot description.
-msgid "The upper part of the plugin settings page (General Settings)."
-msgstr "プラグイン設定ページの上部 (全般設定)。"
-
-#. Found in description list item.
-msgid "Fix: Adjusted Japanese translation spacing and punctuation to align with the WordPress translation style guide."
-msgstr "修正: WordPress 翻訳スタイルガイドに合わせるため、日本語翻訳のスペースと句読点を調整しました。"
-
-
-#. Found in description list item.
-msgid "Improve: Enhance internal hooks and architecture to support future extensions."
-msgstr "改善: 将来の拡張に対応するため、内部フックとアーキテクチャを強化しました。"
-
-#. Found in description list item.
-msgid "Add: Option to automatically disable sticky video on narrow (mobile) viewports."
-msgstr "追加: 幅の狭い (モバイル) ビューポートで追従動画を自動的に無効にするオプション。"
-
-#. Found in description list item.
-msgid "Add: Option to select display position (Bottom Right or Bottom Left)."
-msgstr "追加: 表示位置 (右下または左下) を選択するオプション。"
-
-#. Found in description header.
-msgid "1.6.0"
-msgstr "1.6.0"
 
 #. Screenshot description.
 msgid "The YouTube video player showing in a sticky (fixed position) state in the bottom-right corner when scrolling down the WordPress post."
@@ -212,65 +281,11 @@ msgstr "WordPress の「プラグイン」画面でプラグインを有効化�
 msgid "Upload the plugin files to the <code>/wp-content/plugins/ku-sticky-video-for-youtube</code> directory, or install the plugin through the WordPress plugins screen directly."
 msgstr "プラグインのファイルを <code>/wp-content/plugins/ku-sticky-video-for-youtube</code> ディレクトリにアップロードするか、WordPress のプラグイン画面から直接インストールします。"
 
-#. Found in description paragraph.
+#. Found in faq paragraph.
 msgid "You can add the excluded CSS class (configured in the settings page, default: <code>no-sticky</code>) to the YouTube block or its parent container in the WordPress editor under \"Advanced\" -&gt; \"Additional CSS class(es)\"."
 msgstr "WordPress エディターの「高度な設定」 -&gt;「追加 CSS クラス」で、除外対象の CSS クラス (設定ページで設定可能、デフォルト: <code>no-sticky</code>) を YouTube ブロックまたはその親コンテナに追加できます。"
 
-#. Found in description paragraph.
-msgid ""
-"To rebuild the minified assets, run the following commands in the plugin directory:\n"
-"1. <code>npm install</code> (to install build dependencies)\n"
-"2. <code>npm run build</code> (to compile the source files using <code>@wordpress/scripts</code>)"
-msgstr ""
-"圧縮されたアセットを再ビルドするには、プラグインディレクトリで次のコマンドを実行します:\n"
-"1. <code>npm install</code> (ビルド用の依存関係をインストール)\n"
-"2. <code>npm run build</code> (<code>@wordpress/scripts</code> を使用してソースファイルをコンパイル)"
-
-#. Found in description paragraph.
-msgid ""
-"This plugin contains minified JavaScript for performance. The complete, unminified source code is publicly available on GitHub:\n"
-"https://github.com/karasunouta/ku-sticky-video-for-youtube"
-msgstr ""
-"このプラグインには、パフォーマンス向上のために圧縮された JavaScript が含まれています。圧縮されていない完全なソースコードは、GitHub で公開されています:\n"
-"https://github.com/karasunouta/ku-sticky-video-for-youtube"
-
-#. Found in description list item.
-msgid "Initial release."
-msgstr "初期リリース。"
-
-#. Found in description list item.
-msgid "Add: License declarations for WordPress.org submission."
-msgstr "追加: WordPress.org への申請用ライセンス表記を追加。"
-
-#. Found in description list item.
-msgid "Fix: Settings page security enhancements."
-msgstr "修正: 設定ページのセキュリティを強化。"
-
-#. Found in description list item.
-msgid "Fix: Compatibility headers and PHP version."
-msgstr "修正: 互換性ヘッダーと PHP バージョンを修正。"
-
-#. Found in description list item.
-msgid "Update: Updated version to 1.5.0."
-msgstr "更新: バージョンを1.5.0に更新。"
-
-#. Found in description list item.
-msgid "Rename: Renamed plugin from \"Sticky YouTube\" to \"KU Sticky Video for YouTube\"."
-msgstr "名称変更: プラグイン名を「Sticky YouTube」から「KU Sticky Video for YouTube」に変更。"
-
-#. Found in description header.
-msgid "1.0.0"
-msgstr "1.0.0"
-
-#. Found in description header.
-msgid "1.4.3"
-msgstr "1.4.3"
-
-#. Found in description header.
-msgid "1.5.0"
-msgstr "1.5.0"
-
-#. Found in description header.
+#. Found in faq header.
 msgid "How can I prevent a specific YouTube video from floating?"
 msgstr "特定の YouTube 動画が追従表示されないようにするにはどうすればよいですか ?"
 
@@ -278,250 +293,172 @@ msgstr "特定の YouTube 動画が追従表示されないようにするには
 msgid "Features"
 msgstr "機能"
 
-#. Found in description header.
-msgid "Build Instructions (for developers)"
-msgstr "ビルド手順 (開発者向け)"
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Security: Escaped settings export output with <code>esc_html()</code>."
+msgstr "セキュリティ: 設定エクスポートの出力を <code>esc_html()</code> でエスケープしました。"
 
-#. Found in description header.
-msgid "Build Instructions"
-msgstr "ビルド手順"
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Change: Updated plugin display name to Karasunouta Sticky Video for YouTube and simplified admin page title."
+msgstr "変更: プラグインの表示名を「Karasunouta Sticky Video for YouTube」に更新し、管理ページのタイトルを簡潔にしました。"
 
-#. Found in description header.
-msgid "1.8.4"
-msgstr "1.8.4"
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Compatibility: Verified compatibility with WordPress 7.2."
+msgstr "互換性: WordPress 7.2との互換性を確認しました。"
 
-#. Found in description list item.
-msgid "Fix: Resolved an issue where a paused sticky video would be permanently dismissed on mobile scroll (due to height-only resize event from address bar toggling) or screen orientation change."
-msgstr "修正: 一時停止中の追従動画が、モバイル端末でのスクロールや画面の向きの変更によって、完全に非表示になってしまう問題（アドレスバーの開閉に伴う高さ変化のみのリサイズイベントなどに起因）を解決しました。"
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fix: Resolved an issue where the sticky player did not appear after waiting for playback when video lazy loading plugins were active."
+msgstr "修正: 動画の遅延読み込みプラグインが有効な環境で、再生待機後に追従プレイヤーが表示されない問題を解決しました。"
 
-#. Found in description header.
-msgid "1.8.5"
-msgstr "1.8.5"
-
-#. Found in description list item.
-msgid "Fix: Resolved an issue where a paused sticky video would unexpectedly reappear when scrolling back to the original position and then scrolling past it."
-msgstr "修正: 一時停止して閉じた追従動画が、元の表示位置に戻った後にさらにスクロールすると、意図せず再出現してしまう問題を解決しました。"
-
-#. Found in description header.
-msgid "1.8.6"
-msgstr "1.8.6"
-
-#. Found in description list item.
-msgid "Maintenance: Version bump."
-msgstr "メンテナンス: バージョンを更新しました。"
-
-#. Found in description list item.
-msgid "Improve: Split the Trigger Settings description into two lines with a tooltip footnote for the free-version limitation note, improving readability and translation granularity."
-msgstr "改善: トリガー設定の説明文を2行に分割し、通常版制限についての注釈をツールチップ形式で表示するよう変更しました。可読性と翻訳単位の粒度が向上しています。"
-
-#. Found in description list item.
-msgid "Add: Pro version upsell card at the bottom of the settings page with a link to the sales page."
-msgstr "追加: 設定ページ末尾に Pro 版の案内カード (販売ページへのリンク付き) を追加しました。"
-
-#. Found in description header.
-msgid "Free vs Pro Feature Comparison"
-msgstr "通常版 vs Pro 版 機能比較"
-
-#. Found in description paragraph.
-msgid ""
-"Need more control? <strong>KU Sticky Video for YouTube Pro</strong> adds a suite of advanced options for power users and professional sites.\n"
-"👉 <a href=\"https://karasunouta.com/en/store/ku-sticky-video-for-youtube-pro/\">View Pro details and pricing</a> | <a href=\"https://karasunouta.com/en/ku-sticky-video-for-youtube-pro-demo/\">Try the live demo</a>"
-msgstr ""
-"さらに高度な設定をお求めですか ? <strong>KU Sticky Video for YouTube Pro</strong> は、パワーユーザーやプロフェッショナルサイト向けに多彩な高度オプションを追加します。\n"
-"👉 <a href=\"https://karasunouta.com/store/ku-sticky-video-for-youtube-pro/\">Pro 版の詳細と価格を見る</a> | <a href=\"https://karasunouta.com/ku-sticky-video-for-youtube-pro-demo/\">ライブデモを試す</a>"
-
-#. Found in description list item.
-msgid "<strong>Target Video Selection</strong>: [Free] Exclusion mode only — add a CSS class to opt videos out. / [Pro] Inclusion mode also available — add a CSS class to opt specific videos in."
-msgstr "<strong>ターゲット動画の選択方法</strong>: [通常版] 除外モードのみ — CSS クラスを追加して特定の動画を対象外にします。/ [Pro] 包含モードも利用可能 — CSS クラスを追加して特定の動画だけを追従対象にできます。"
-
-#. Found in description list item.
-msgid "<strong>Multiple Video Support</strong>: [Free] Only the first matched video becomes sticky. / [Pro] Sticky target auto-switches to whichever video is currently playing."
-msgstr "<strong>複数動画への対応</strong>: [通常版] 対象となる最初の動画のみ追従表示されます。/ [Pro] 再生中の動画に追従対象が自動的に切り替わります。"
-
-#. Found in description list item.
-msgid "<strong>Sticky Positioning</strong>: [Free] Bottom-right and bottom-left. / [Pro] All four corners (top-right and top-left added)."
-msgstr "<strong>追従表示の位置</strong>: [通常版] 右下・左下のみ。/ [Pro] 4 隅すべて (右上・左上が追加)。"
-
-#. Found in description list item.
-msgid "<strong>Screen Margins</strong>: [Free] Fixed at 20px from screen edges. / [Pro] Independently adjustable in pixels for horizontal and vertical offsets."
-msgstr "<strong>画面の余白</strong>: [通常版] 画面端から 20px 固定。/ [Pro] 水平・垂直方向のオフセットをそれぞれピクセル単位で個別に調整可能。"
-
-#. Found in description list item.
-msgid "<strong>Maximum Player Height</strong>: [Free] Fixed at 50% of viewport height. / [Pro] Adjustable from 10% to 100% of viewport height."
-msgstr "<strong>プレイヤーの最大高さ</strong>: [通常版] 表示領域の高さの 50% 固定。/ [Pro] 表示領域の高さの 10% 〜 100% の範囲で調整可能。"
-
-#. Found in description list item.
-msgid "<strong>Exclusion Zones</strong>: [Free] Not available. / [Pro] Suppress sticky within a defined pixel range from the top or bottom of the viewport — useful for avoiding overlap with fixed headers, ads, or cookie banners."
-msgstr "<strong>除外ゾーン</strong>: [通常版] 非対応。/ [Pro] ビューポートの上端または下端から指定のピクセル範囲内で追従表示を抑制 — 固定ヘッダーや広告、クッキーバナーなどとの重なり防止に有効。"
-
-#. Found in description list item.
-msgid "<strong>Mobile Handling</strong>: [Free] Auto-disables when the viewport is too narrow for the player. / [Pro] Also supports a custom viewport-width breakpoint to disable sticky on specific device sizes."
-msgstr "<strong>モバイル対応</strong>: [通常版] プレイヤーを表示できないほどビューポートが狭い場合は自動無効化。/ [Pro] 特定のデバイスサイズで追従を無効にするカスタムブレークポイントの設定にも対応。"
-
-#. Found in description list item.
-msgid "<strong>Keep Sticky on End</strong>: [Free] Not available. / [Pro] Optionally keep the player sticky after playback ends — great for tutorials and course content."
-msgstr "<strong>再生終了後も追従を維持</strong>: [通常版] 非対応。/ [Pro] 再生終了後も追従表示を維持するオプション — チュートリアルやコース動画に最適。"
-
-#. Found in description list item.
-msgid "<strong>Player Styling</strong>: [Free] Fixed design (8px border-radius, default shadow, no border). / [Pro] Fully customizable border-radius, shadow opacity, border width, and border color."
-msgstr "<strong>プレイヤーのスタイル</strong>: [通常版] デザイン固定 (border-radius: 8px、デフォルトのシャドウ、ボーダーなし)。/ [Pro] border-radius・シャドウの透明度・ボーダーの太さ・色を自由にカスタマイズ可能。"
-
-#. Found in description list item.
-msgid "<strong>Close Button</strong>: [Free] Standard design, fixed at top-right. / [Pro] Customizable colors and placement (all 4 corners). Option to show only when the video is paused."
-msgstr "<strong>閉じるボタン</strong>: [通常版] 標準デザイン、右上固定。/ [Pro] 色と配置 (4 隅から選択) をカスタマイズ可能。動画の一時停止中のみ表示するオプションあり。"
-
-#. Found in description list item.
-msgid "<strong>Live Preview</strong>: [Free] Not available. / [Pro] Real-time preview in the settings panel with one-click reset to defaults."
-msgstr "<strong>ライブプレビュー</strong>: [通常版] 非対応。/ [Pro] 設定パネル内でリアルタイムプレビューを表示。ワンクリックでデフォルトにリセット可能。"
-
-#. Found in description list item.
-msgid "<strong>Filter Hooks</strong>: [Free] Not available. / [Pro] Override settings conditionally per page via a filter hook in functions.php."
-msgstr "<strong>フィルターフック</strong>: [通常版] 非対応。/ [Pro] functions.php のフィルターフックを使ってページごとに設定を上書き可能。"
-
-#. Found in description list item.
-msgid "<strong>Updates</strong>: [Free] Auto-updates through WordPress.org. / [Pro] Auto-updates via the WordPress dashboard after license activation in settings."
-msgstr "<strong>アップデート</strong>: [通常版] WordPress.org 経由で自動更新。/ [Pro] 設定でライセンスを有効化後、WordPress ダッシュボードから自動更新。"
-
-#. Found in description header.
-msgid "Is there a Pro version with more features?"
-msgstr "より多くの機能を備えた Pro 版はありますか ?"
-
-#. Found in description paragraph.
-msgid ""
-"Yes! <strong>KU Sticky Video for YouTube Pro</strong> extends the free plugin with advanced targeting, full design customization, exclusion zones, per-page filter hooks, and more.\n"
-"👉 <a href=\"https://karasunouta.com/en/store/ku-sticky-video-for-youtube-pro/\">View Pro details and pricing</a> | <a href=\"https://karasunouta.com/en/ku-sticky-video-for-youtube-pro-demo/\">Try the live demo</a>"
-msgstr ""
-"はい ! <strong>KU Sticky Video for YouTube Pro</strong> は、高度なターゲティング、デザインの完全カスタマイズ、除外ゾーン、ページ単位のフィルターフックなど、多彩な機能で通常版を拡張します。\n"
-"👉 <a href=\"https://karasunouta.com/store/ku-sticky-video-for-youtube-pro/\">Pro 版の詳細と価格を見る</a> | <a href=\"https://karasunouta.com/ku-sticky-video-for-youtube-pro-demo/\">ライブデモを試す</a>"
-
-#. Found in description header.
-msgid "1.9.0"
-msgstr "1.9.0"
-
-#. Found in description header.
-msgid "Resources"
-msgstr "リソース"
-
-#. Found in description list item.
-msgid "📖 <strong>Interactive Demo &amp; Guide</strong>: To experience the sticky video effect live on a blog post, read the backstory behind the plugin, and see setup screenshots, check out the <a href=\"https://karasunouta.com/en/wp-plugins/ku-sticky-video-for-youtube/\">KU Sticky Video for YouTube Introduction &amp; Live Demo</a>."
-msgstr "📖 <strong>インタラクティブデモ &amp; ガイド</strong>: ブログ記事上で実際に動画の追従効果を体験し、プラグイン開発の背景にあるストーリーを読み、設定手順のスクリーンショットを確認するには、<a href=\"https://karasunouta.com/wp-plugins/ku-sticky-video-for-youtube/\">KU Sticky Video for YouTube の紹介 &amp; ライブデモ</a> をご覧ください。"
-
-#. Found in description list item.
-msgid "💻 <strong>Open Source</strong>: This plugin contains minified JavaScript for performance. The complete, unminified source code is available on <a href=\"https://github.com/karasunouta/ku-sticky-video-for-youtube\">GitHub</a>."
-msgstr "💻 <strong>オープンソース</strong>: このプラグインにはパフォーマンス向上のために圧縮された JavaScript が含まれています。圧縮されていない完全なソースコードは <a href=\"https://github.com/karasunouta/ku-sticky-video-for-youtube\">GitHub</a> で公開されています。"
-
-#. Found in description list item.
-msgid "Add: Support for lazy-loaded YouTube embedded videos by observing DOM changes via MutationObserver."
-msgstr "追加: MutationObserver を使用して DOM の変更を監視し、遅延読み込み (Lazy Load) された YouTube 埋め込み動画に対応しました。"
-
-#. Found in description list item.
-msgid "Change: Removed \"Always (Scroll Follow)\" trigger mode and unified the behavior to \"Only when playing\" to eliminate configuration confusion and improve compatibility with lazy-loaded videos."
-msgstr "変更: 「常に (スクロール追従)」トリガーモードを廃止し、「再生中のみ」に一本化することで、設定の混乱を解消し遅延読み込み動画との互換性を向上させました。"
-
-#. Found in description list item.
-msgid "Fix: Support for privacy-enhanced YouTube embeds by including youtube-nocookie.com domain in player detection."
-msgstr "修正: プレイヤーの検出条件に youtube-nocookie.com ドメインを追加し、プライバシー強化モードの YouTube 埋め込み動画に対応しました。"
-
-#. Found in description list item.
-msgid "Fix: Compatibility headers and PHP version compatibility."
-msgstr "修正: 互換性ヘッダーと PHP バージョンの互換性を調整しました。"
-
-#. Found in description header.
-msgid "1.8.8"
-msgstr "1.8.8"
-
-#. Found in description list item.
-msgid "Improve: Prevent duplicate script tags by checking for existing YouTube API scripts in the DOM."
-msgstr "改善: DOM 内の既存の YouTube API スクリプトを確認することで、重複したスクリプトタグの読み込みを防止しました。"
-
-#. Found in description list item.
-msgid "Fix: Ensure YT.get() utilizes the element's ID string as the primary argument per official API specification with a DOM element fallback."
-msgstr "修正: 公式 API 仕様に基づき、YT.get() の第一引数として要素の ID 文字列を使用し、フォールバックとして DOM 要素を使用するようにしました。"
-
-#. Found in description header.
-msgid "Why does a subsequent video become sticky instead of the first video when using a lazy-loading plugin?"
-msgstr "LazyLoad 系プラグインを使用している際、ページの最初の動画ではなく2番目以降の動画が追従プレイヤーになってしまうのはなぜですか ?"
-
-#. Found in description paragraph.
-msgid "Due to how lazy-loading plugins defer iframe loading, initial detection of the first video may not be stable. To ensure stable operation, please add the page's first YouTube video embed to the exclusion list in your lazy-loading plugin's settings."
-msgstr "LazyLoad 系プラグインの読み込みタイミングにより、最初の動画の自動検出が不安定になる場合があります。安定して動作させるには、ご利用の LazyLoad 系プラグインの設定で、ページの最初の YouTube 埋め込み動画を遅延読み込み (LazyLoad) の対象外に設定してください。"
-
-#. Found in description header.
-msgid "Does it work with the \"EmbedPlus for YouTube\" plugin?"
-msgstr "EmbedPlus for YouTube プラグインで埋め込んだ動画に対応していますか ?"
-
-#. Found in description paragraph.
-msgid "Due to the highly customized nature of the \"EmbedPlus for YouTube\" plugin (such as dynamic lazy-loading and custom player wrappers), it cannot be tracked automatically out of the box. However, you can achieve full compatibility by adding a small code snippet to your theme. Please refer to the \"EmbedPlus for YouTube Compatibility\" section for instructions."
-msgstr "EmbedPlus for YouTube プラグインは独自のカスタマイズ (動的な遅延読み込みやカスタムプレイヤーラッパーなど) が行われているため、標準の状態では自動的に追跡できません。しかし、お使いのテーマに短いコードスニペットを追加することで、完全な互換性を確保できます。具体的な手順については、「EmbedPlus for YouTube 互換性」セクションを参照してください。"
-
-#. Found in description header.
-msgid "EmbedPlus for YouTube Compatibility"
-msgstr "EmbedPlus for YouTube 互換性"
-
-#. Found in description paragraph.
-msgid "The \"EmbedPlus for YouTube\" plugin uses a unique architecture with custom initialization wrappers and dynamic lazy-loading. Because of these modifications, standard player tracking scripts cannot automatically capture its state change events."
-msgstr "EmbedPlus for YouTube プラグインは、カスタム初期化ラッパーや動的な遅延読み込みといった独自のアーキテクチャを採用しています。これらのカスタマイズの影響により、標準のプレイヤー追従スクリプトでは再生状態の変更イベントを自動的にキャッチできません。"
-
-#. Found in description paragraph.
-msgid "To enable the sticky video effect for videos embedded via EmbedPlus, add the following PHP code snippet to your theme's <code>functions.php</code> file (preferably in a child theme):"
-msgstr "EmbedPlus 経由で埋め込まれた動画で追従効果を有効にするには、以下の PHP コードスニペットをお使いのテーマ (子テーマを推奨) の <code>functions.php</code> ファイルに追加してください:"
-
-#. Found in description header.
-msgid "1.10.0"
-msgstr "1.10.0"
-
-#. Found in description list item.
-msgid "Add: JS filter hooks (<code>ku_sticky_video_for_youtube_get_existing_player</code>) and global relay API (<code>window.kuStickyVideoForYouTube.handleStateChange</code>) to support third-party player compatibility."
-msgstr "追加: サードパーティ製プレイヤーとの互換性をサポートするため、JS フィルターフック (<code>ku_sticky_video_for_youtube_get_existing_player</code>) およびグローバル中継 API (<code>window.kuStickyVideoForYouTube.handleStateChange</code>) を追加しました。"
-
-#. Found in description list item.
+#. Found in changelog list item.
+#, gp-priority: low
 msgid "Add: State caching mechanism to safely retrieve playback status of customized/obfuscated player objects."
 msgstr "追加: カスタマイズまたは難読化されたプレイヤーオブジェクトの再生状態を安全に取得するための、状態キャッシュメカニズムを実装しました。"
 
-#. Found in description header.
-msgid "Tested Compatible Plugins"
-msgstr "併用動作確認済みプラグイン"
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Add: JS filter hooks (<code>ku_sticky_video_for_youtube_get_existing_player</code>) and global relay API (<code>window.kuStickyVideoForYouTube.handleStateChange</code>) to support third-party player compatibility."
+msgstr "追加: サードパーティ製プレイヤーとの互換性をサポートするため、JS フィルターフック (<code>ku_sticky_video_for_youtube_get_existing_player</code>) およびグローバル中継 API (<code>window.kuStickyVideoForYouTube.handleStateChange</code>) を追加しました。"
 
-#. Found in description paragraph.
-msgid "The following plugins have been tested and confirmed to work seamlessly alongside this plugin:"
-msgstr "以下のプラグインは、本プラグインと併用して正常に動作することを確認しています:"
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fix: Support for privacy-enhanced YouTube embeds by including youtube-nocookie.com domain in player detection."
+msgstr "修正: プレイヤーの検出条件に youtube-nocookie.com ドメインを追加し、プライバシー強化モードの YouTube 埋め込み動画に対応しました。"
 
-#. Found in description list item.
-msgid "<a href=\"https://wordpress.org/plugins/embed-optimizer/\">Embed Optimizer</a>"
-msgstr "<a href=\"https://wordpress.org/plugins/embed-optimizer/\">Embed Optimizer</a>"
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Change: Removed \"Always (Scroll Follow)\" trigger mode and unified the behavior to \"Only when playing\" to eliminate configuration confusion and improve compatibility with lazy-loaded videos."
+msgstr "変更: 「常に (スクロール追従)」トリガーモードを廃止し、「再生中のみ」に一本化することで、設定の混乱を解消し遅延読み込み動画との互換性を向上させました。"
 
-#. Found in description list item.
-msgid "<a href=\"https://wordpress.org/plugins/lazy-load-for-videos/\">Lazy Load for Videos</a>"
-msgstr "<a href=\"https://wordpress.org/plugins/lazy-load-for-videos/\">Lazy Load for Videos</a>"
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Add: Support for lazy-loaded YouTube embedded videos by observing DOM changes via MutationObserver."
+msgstr "追加: MutationObserver を使用して DOM の変更を監視し、遅延読み込み (Lazy Load) された YouTube 埋め込み動画に対応しました。"
 
-#. Found in description list item.
-msgid "<a href=\"https://wordpress.org/plugins/youtube-embed-plus/\">EmbedPlus for YouTube</a>: Requires JS hook configuration in functions.php (see the \"EmbedPlus for YouTube Compatibility\" section below for details)"
-msgstr "<a href=\"https://wordpress.org/plugins/youtube-embed-plus/\">EmbedPlus for YouTube</a>: functions.php などで JS フックの設定が必要 (詳細は下記の「EmbedPlus for YouTube 互換性」セクションを参照)"
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fix: Ensure YT.get() utilizes the element's ID string as the primary argument per official API specification with a DOM element fallback."
+msgstr "修正: 公式 API 仕様に基づき、YT.get() の第一引数として要素の ID 文字列を使用し、フォールバックとして DOM 要素を使用するようにしました。"
 
-#. Found in description list item.
-msgid "<a href=\"https://wordpress.org/plugins/youtube-embed-plus/\">EmbedPlus for YouTube</a>: Requires JS hook configuration (e.g. in functions.php)"
-msgstr "<a href=\"https://wordpress.org/plugins/youtube-embed-plus/\">EmbedPlus for YouTube</a>: functions.php などで JS フックの設定が必要"
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Improve: Prevent duplicate script tags by checking for existing YouTube API scripts in the DOM."
+msgstr "改善: DOM 内の既存の YouTube API スクリプトを確認することで、重複したスクリプトタグの読み込みを防止しました。"
 
-#. Found in installation paragraph.
-msgid "To rebuild the minified assets, run the following commands in the plugin directory:"
-msgstr "圧縮されたアセットを再ビルドするには、プラグインディレクトリで次のコマンドを実行します:"
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fix: Compatibility headers and PHP version compatibility."
+msgstr "修正: 互換性ヘッダーと PHP バージョンの互換性を調整しました。"
 
-#. Found in installation paragraph.
-msgid "<strong>Build Instructions (for developers)</strong>"
-msgstr "<strong>ビルド手順 (開発者向け)</strong>"
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Add: Pro version upsell card at the bottom of the settings page with a link to the sales page."
+msgstr "追加: 設定ページ末尾に Pro 版の案内カード (販売ページへのリンク付き) を追加しました。"
 
-#. Found in installation list item.
-msgid "<code>npm run build</code> (to compile the source files using <code>@wordpress/scripts</code>)"
-msgstr "<code>npm run build</code> (<code>@wordpress/scripts</code> を使用してソースファイルをコンパイル)"
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Improve: Split the Trigger Settings description into two lines with a tooltip footnote for the free-version limitation note, improving readability and translation granularity."
+msgstr "改善: トリガー設定の説明文を2行に分割し、通常版制限についての注釈をツールチップ形式で表示するよう変更しました。可読性と翻訳単位の粒度が向上しています。"
 
-#. Found in installation list item.
-msgid "<code>npm install</code> (to install build dependencies)"
-msgstr "<code>npm install</code> (ビルド用の依存関係をインストール)"
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fix: Resolved an issue where a paused sticky video would unexpectedly reappear when scrolling back to the original position and then scrolling past it."
+msgstr "修正: 一時停止して閉じた追従動画が、元の表示位置に戻った後にさらにスクロールすると、意図せず再出現してしまう問題を解決しました。"
 
-#. Found in description header.
-msgid "1.10.1"
-msgstr "1.10.1"
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fix: Resolved an issue where a paused sticky video would be permanently dismissed on mobile scroll (due to height-only resize event from address bar toggling) or screen orientation change."
+msgstr "修正: 一時停止中の追従動画が、モバイル端末でのスクロールや画面の向きの変更によって、完全に非表示になってしまう問題（アドレスバーの開閉に伴う高さ変化のみのリサイズイベントなどに起因）を解決しました。"
 
-#. Found in description list item.
-msgid "Fix: Resolved an issue where the sticky player did not appear after waiting for playback when video lazy loading plugins were active."
-msgstr "修正: 動画の遅延読み込み (Lazy Load) プラグインの有効時、再生開始を待ってからスクロールした際に追従プレイヤーが表示されない問題を解決しました。"
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fix: Resolved an issue where sticky borders and box-sizing styles would leak and remain on the original video player after dismissing the sticky state."
+msgstr "修正: 追従状態を解除した後に、追従時のボーダーや box-sizing のスタイルが元の動画プレイヤーに残ってしまう問題を解決しました。"
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Add: Settings link on plugins list page."
+msgstr "追加: プラグイン一覧ページに設定リンクを追加しました。"
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Improve: Implemented conditional asset loading on PHP side to skip loading JS/CSS on singular pages that do not contain any YouTube video embeds."
+msgstr "改善：PHP 側でアセットの条件付き読み込みを実装し、YouTube 動画の埋め込みが含まれない個別ページにおいて JS および CSS の読み込みをスキップするようにしました。"
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Improve: Migrated scroll tracking to IntersectionObserver API to eliminate layout reflows (getBoundingClientRect) for a much smoother scroll experience."
+msgstr "改善：スクロールの追従判定を IntersectionObserver API に移行し、レイアウトのリフロー (getBoundingClientRect の呼び出し) を排除することで、よりスムーズなスクロールを実現しました。"
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fix: Refined YouTube API iframe loading and initialization timing."
+msgstr "修正: YouTube API の iframe 読み込みおよび初期化タイミングを調整しました。"
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fix: Resolved issue where the sticky player was not dismissed when playing another video while a sticky video is paused."
+msgstr "修正: 追従動画の一時停止中に別の動画を再生した際、追従プレイヤーが閉じられない問題を解決しました。"
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Improve: Auto-limit the floating player's height to 50% of the viewport."
+msgstr "改善: 追従プレイヤーの高さを表示領域の50%までに自動制限しました。"
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Add: Option to hide the floating player when scrolling above the original video's position."
+msgstr "追加: 元の動画の位置より上にスクロールした際、追従プレイヤーを非表示にするオプションを追加しました。"
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Add: Configurable Z-index option to resolve overlapping with sticky header menus and chat widgets."
+msgstr "追加: 固定ヘッダーメニューやチャットウィジェットとの重なりを解消するため、Z-index を設定できるオプションを追加しました。"
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Add: Max-width constraints for percentage-based sizes to prevent exceeding original video width or a custom pixel limit."
+msgstr "追加: パーセンテージ基準のサイズ指定において、元の動画の幅やカスタムピクセル制限を超えないようにするための最大幅制限を追加しました。"
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Add: Support for percentage (%) and pixel (px) width units for the floating player."
+msgstr "追加: 追従プレイヤーの幅の単位として、パーセンテージ (%) およびピクセル (px) に対応しました。"
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Improve: Enhance internal hooks and architecture to support future extensions."
+msgstr "改善: 将来の拡張に対応するため、内部フックとアーキテクチャを強化しました。"
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Add: Option to automatically disable sticky video on narrow (mobile) viewports."
+msgstr "追加: 幅の狭い (モバイル) ビューポートで追従動画を自動的に無効にするオプション。"
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Add: Option to select display position (Bottom Right or Bottom Left)."
+msgstr "追加: 表示位置 (右下または左下) を選択するオプション。"
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Initial release."
+msgstr "初期リリース。"
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Add: License declarations for WordPress.org submission."
+msgstr "追加: WordPress.org への申請用ライセンス表記を追加。"
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fix: Settings page security enhancements."
+msgstr "修正: 設定ページのセキュリティを強化。"
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Rename: Renamed plugin from \"Sticky YouTube\" to \"KU Sticky Video for YouTube\"."
+msgstr "名称変更: プラグイン名を「Sticky YouTube」から「KU Sticky Video for YouTube」に変更。"
