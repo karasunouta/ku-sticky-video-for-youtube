@@ -25,10 +25,10 @@ $sticky_width_max_custom_val    = isset( $options['sticky_width_max_custom_val']
 $sticky_z_index                 = isset( $options['sticky_z_index'] ) ? $options['sticky_z_index'] : 9999;
 ?>
 <div class="wrap ku-sticky-video-for-youtube-admin-wrap">
-	<h1 class="screen-reader-text"><?php esc_html_e( 'KU Sticky Video for YouTube Settings', 'ku-sticky-video-for-youtube' ); ?></h1>
+	<h1 class="screen-reader-text"><?php esc_html_e( 'Sticky Video for YouTube Settings', 'ku-sticky-video-for-youtube' ); ?></h1>
 
 	<div class="ku-sticky-video-for-youtube-header">
-		<div class="ku-sticky-video-for-youtube-title">KU Sticky Video for YouTube <span><?php echo esc_html( KU_Sticky_Video_For_YouTube::VERSION ); ?></span></div>
+		<div class="ku-sticky-video-for-youtube-title">Sticky Video for YouTube <span><?php echo esc_html( KU_Sticky_Video_For_YouTube::VERSION ); ?></span></div>
 		<p><?php esc_html_e( 'Configure options for your floating YouTube video player.', 'ku-sticky-video-for-youtube' ); ?></p>
 	</div>
 

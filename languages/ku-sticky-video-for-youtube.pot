@@ -2,7 +2,7 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: KU Sticky Video for YouTube 1.10.1\n"
+"Project-Id-Version: Karasunouta Sticky Video for YouTube 1.10.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ku-sticky-video-for-youtube\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -16,7 +16,7 @@ msgstr ""
 
 #. Plugin Name of the plugin
 #: ku-sticky-video-for-youtube.php
-msgid "KU Sticky Video for YouTube"
+msgid "Karasunouta Sticky Video for YouTube"
 msgstr ""
 
 #. Description of the plugin
@@ -40,7 +40,7 @@ msgstr ""
 
 #: ku-sticky-video-for-youtube.php:235
 #: templates/settings.php:28
-msgid "KU Sticky Video for YouTube Settings"
+msgid "Sticky Video for YouTube Settings"
 msgstr ""
 
 #: ku-sticky-video-for-youtube.php:395

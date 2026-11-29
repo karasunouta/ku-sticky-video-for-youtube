@@ -1,11 +1,11 @@
-=== KU Sticky Video for YouTube ===
+=== Karasunouta Sticky Video for YouTube ===
 Contributors: karasunouta
 Donate link: https://karasunouta.com/
 Tags: sticky video, floating video, youtube, floating, youtube player
 Requires at least: 5.6
-Tested up to: 7.0
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.10.1
+Stable tag: 1.10.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -167,6 +167,11 @@ To rebuild the minified assets, run the following commands in the plugin directo
 2. `npm run build` (to compile the source files using `@wordpress/scripts`)
 
 == Changelog ==
+
+= 1.10.2 =
+* Compatibility: Verified compatibility with WordPress 7.2.
+* Change: Updated plugin display name to Karasunouta Sticky Video for YouTube and simplified admin page title.
+* Security: Escaped settings export output with `esc_html()`.
 
 = 1.10.1 =
 * Fix: Resolved an issue where the sticky player did not appear after waiting for playback when video lazy loading plugins were active.

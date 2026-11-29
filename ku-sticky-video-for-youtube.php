@@ -1,9 +1,9 @@
 <?php
 
 /**
- * Plugin Name: KU Sticky Video for YouTube
+ * Plugin Name: Karasunouta Sticky Video for YouTube
  * Description: Make YouTube video player in posts follow the scroll position, showing in the corner of the page.
- * Version: 1.10.1
+ * Version: 1.10.2
  * Requires at least: 5.6
  * Requires PHP: 7.4
  * Author: karasunouta
@@ -29,7 +29,7 @@ class KU_Sticky_Video_For_YouTube {
 	/**
 	 * プラグインバージョン
 	 */
-	const VERSION = '1.10.1';
+	const VERSION = '1.10.2';
 
 	/**
 	 * スラッグ
@@ -232,8 +232,8 @@ class KU_Sticky_Video_For_YouTube {
 	 */
 	public function add_settings_page() {
 		add_options_page(
-			__( 'KU Sticky Video for YouTube Settings', 'ku-sticky-video-for-youtube' ),
-			'KU Sticky Video for YouTube',
+			__( 'Sticky Video for YouTube Settings', 'ku-sticky-video-for-youtube' ),
+			'Sticky Video for YouTube',
 			'manage_options',
 			$this->slug,
 			array( $this, 'render_settings_page' )
@@ -434,13 +434,12 @@ class KU_Sticky_Video_For_YouTube {
 			echo "array(\n";
 			foreach ( $settings as $key => $val ) {
 				if ( is_bool( $val ) ) {
-					$val_str = $val ? 'true' : 'false';
+					echo "    '" . esc_html( $key ) . "' => " . ( $val ? 'true' : 'false' ) . ",\n";
 				} elseif ( is_numeric( $val ) ) {
-					$val_str = $val;
+					echo "    '" . esc_html( $key ) . "' => " . esc_html( (string) $val ) . ",\n";
 				} else {
-					$val_str = "'" . esc_sql( $val ) . "'";
+					echo "    '" . esc_html( $key ) . "' => '" . esc_html( esc_sql( $val ) ) . "',\n";
 				}
-				echo "    '" . esc_html( $key ) . "' => " . $val_str . ",\n";
 			}
 			echo ");\n";
 			exit;

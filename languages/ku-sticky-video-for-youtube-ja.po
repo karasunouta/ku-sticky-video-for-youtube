@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: KU Sticky Video for YouTube 1.9.0\n"
+"Project-Id-Version: Karasunouta Sticky Video for YouTube 1.10.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ku-sticky-video-for-youtube\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -8,15 +8,15 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2026-06-16T10:26:59+02:00\n"
-"PO-Revision-Date: 2026-06-16 17:30+0900\n"
+"PO-Revision-Date: 2026-11-29 16:00+0900\n"
 "Language: ja\n"
 "X-Generator: Poedit 3.8\n"
 "X-Domain: ku-sticky-video-for-youtube\n"
 
 #. Plugin Name of the plugin
 #: ku-sticky-video-for-youtube.php
-msgid "KU Sticky Video for YouTube"
-msgstr "KU Sticky Video for YouTube"
+msgid "Karasunouta Sticky Video for YouTube"
+msgstr "Karasunouta Sticky Video for YouTube"
 
 #. Description of the plugin
 #: ku-sticky-video-for-youtube.php
@@ -30,8 +30,8 @@ msgstr "karasunouta"
 
 #: ku-sticky-video-for-youtube.php:234
 #: templates/settings.php:30
-msgid "KU Sticky Video for YouTube Settings"
-msgstr "KU Sticky Video for YouTube 設定"
+msgid "Sticky Video for YouTube Settings"
+msgstr "Sticky Video for YouTube 設定"
 
 #: templates/settings.php:34
 msgid "Configure options for your floating YouTube video player."
